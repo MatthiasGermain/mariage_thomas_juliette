@@ -20,9 +20,10 @@ import { mariage } from '../data/content';
     </figure>
 
     <a class="lien" href="#presence" data-revele style="--delai: 1.7s">Confirme ta<br />présence</a>
-  </div>
 
-  <p class="accroche" data-revele style="--delai: 2s">ont la joie de vous inviter à leur mariage</p>
+    <!-- Dans la grille : sous la scène sur ordinateur, juste sous le photomaton sur téléphone -->
+    <p class="accroche" data-revele style="--delai: 2s">ont la joie de vous inviter à leur mariage</p>
+  </div>
 </section>
 
 <style>
@@ -86,6 +87,7 @@ import { mariage } from '../data/content';
   }
 
   .accroche {
+    grid-column: 1 / -1;
     margin: clamp(1.5rem, 3vw, 2.25rem) 0 0;
     font-family: var(--font-serif);
     font-weight: 700;
@@ -109,6 +111,14 @@ import { mariage } from '../data/content';
       grid-row: 1;
       justify-self: center;
       width: min(80vw, 20rem);
+    }
+    /* Sur téléphone : la phrase suit les noms et la date, puis viennent les deux liens */
+    .accroche {
+      grid-row: 2;
+      margin: 0;
+    }
+    .lien {
+      grid-row: 3;
     }
   }
 </style>
