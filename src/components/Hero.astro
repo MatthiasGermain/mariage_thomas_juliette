@@ -1,12 +1,12 @@
 ---
-import { mariage } from '../data/content';
+import { mariage, liens } from '../data/content';
 ---
 
 <section id="bienvenue" class="hero rayures">
   <h1 class="script noms" data-revele="ecrit" style="--delai: 0.2s">Juliette <span class="et">&</span> Thomas</h1>
 
   <div class="scene">
-    <a class="lien" href="#programme" data-revele style="--delai: 1.5s">Détails</a>
+    <a class="lien" href={liens.listeMariage} target="_blank" rel="noopener" data-revele style="--delai: 1.5s">Liste de<br />mariage</a>
 
     <!-- Planche photomaton fournie (date incluse), fond détouré -->
     <figure class="photomaton" data-revele="pose" style="--delai: 0.6s">
