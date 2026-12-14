@@ -21,13 +21,13 @@ import { rsvp, liens } from '../data/content';
       <p class="accroche">{rsvp.accroche}</p>
       <div class="texte">{rsvp.textes.map((t) => <p>{t}</p>)}</div>
       {
-        liens.cagnotte && (
+        liens.listeMariage && (
           <p class="texte">
-            Si vous voulez nous aider dans notre début de vie à deux, une{' '}
-            <a href={liens.cagnotte} target="_blank" rel="noopener">
-              cagnotte
+            Si vous voulez nous aider dans notre début de vie à deux, notre{' '}
+            <a href={liens.listeMariage} target="_blank" rel="noopener">
+              liste de mariage
             </a>{' '}
-            est ouverte.
+            est en ligne.
           </p>
         )
       }
